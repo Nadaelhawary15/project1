@@ -1,0 +1,235 @@
+[
+    {
+        "id": 1,
+        "sku": "FS-0114",
+        "name": "Waxed Canvas Tool Roll",
+        "price": 42,
+        "image": "https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=600&q=80",
+        "tags": [
+            "tools",
+            "workshop"
+        ]
+    },
+    {
+        "id": 2,
+        "sku": "FS-0227",
+        "name": "Brass Pocket Compass",
+        "price": 28,
+        "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80",
+        "tags": [
+            "outdoor",
+            "gear"
+        ]
+    },
+    {
+        "id": 3,
+        "sku": "FS-0335",
+        "name": "Enamel Camp Mug",
+        "price": 16,
+        "image": "https://images.unsplash.com/photo-1517705008128-361805f42e86?w=600&q=80",
+        "tags": [
+            "kitchen",
+            "outdoor"
+        ]
+    },
+    {
+        "id": 4,
+        "sku": "FS-0449",
+        "name": "Cast Iron Skillet, 10in",
+        "price": 55,
+        "image": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=600&q=80",
+        "tags": [
+            "kitchen"
+        ]
+    },
+    {
+        "id": 5,
+        "sku": "FS-0512",
+        "name": "Hand-Forged Hatchet",
+        "price": 89,
+        "image": "https://picsum.photos/seed/hatchet-fs0512/600/450",
+        "tags": [
+            "tools",
+            "outdoor"
+        ]
+    },
+    {
+        "id": 6,
+        "sku": "FS-0648",
+        "name": "Linen Apron, Charcoal",
+        "price": 38,
+        "image": "https://picsum.photos/seed/apron-fs0648/600/450",
+        "tags": [
+            "workshop",
+            "kitchen"
+        ]
+    },
+    {
+        "id": 7,
+        "sku": "FS-0771",
+        "name": "Refillable Brass Lighter",
+        "price": 24,
+        "image": "https://images.unsplash.com/photo-1585909695284-32d2985ac9c0?w=600&q=80",
+        "tags": [
+            "gear"
+        ]
+    },
+    {
+        "id": 8,
+        "sku": "FS-0803",
+        "name": "Leather Tool Belt",
+        "price": 64,
+        "image": "https://picsum.photos/seed/toolbelt-fs0803/600/450",
+        "tags": [
+            "tools",
+            "workshop"
+        ]
+    },
+    {
+        "id": 9,
+        "sku": "FS-0917",
+        "name": "Wool Camp Blanket",
+        "price": 78,
+        "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&q=80",
+        "tags": [
+            "outdoor"
+        ]
+    },
+    {
+        "id": 10,
+        "sku": "FS-1024",
+        "name": "Stainless Pour-Over Kettle",
+        "price": 46,
+        "image": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600&q=80",
+        "tags": [
+            "kitchen",
+            "gear"
+        ]
+    },
+    {
+        "id": 11,
+        "sku": "FS-1138",
+        "name": "Field Notebook, Set of 3",
+        "price": 14,
+        "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600&q=80",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": 12,
+        "sku": "FS-1245",
+        "name": "Brass Desk Lamp",
+        "price": 92,
+        "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600&q=80",
+        "tags": [
+            "lighting",
+            "workshop"
+        ]
+    },
+    {
+        "id": 13,
+        "sku": "FS-1356",
+        "name": "Whetstone Sharpening Kit",
+        "price": 33,
+        "image": "https://picsum.photos/seed/whetstone-fs1356/600/450",
+        "tags": [
+            "tools"
+        ]
+    },
+    {
+        "id": 14,
+        "sku": "FS-1462",
+        "name": "Beeswax Fire Starters",
+        "price": 12,
+        "image": "https://picsum.photos/seed/firestarter-fs1462/600/450",
+        "tags": [
+            "outdoor",
+            "gear"
+        ]
+    },
+    {
+        "id": 15,
+        "sku": "FS-1579",
+        "name": "Copper Measuring Cups",
+        "price": 30,
+        "image": "https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?w=600&q=80",
+        "tags": [
+            "kitchen"
+        ]
+    },
+    {
+        "id": 16,
+        "sku": "FS-1683",
+        "name": "Fountain Pen, Walnut Barrel",
+        "price": 48,
+        "image": "https://picsum.photos/seed/pen-fs1683/600/450",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": 17,
+        "sku": "FS-1794",
+        "name": "Canvas Work Gloves",
+        "price": 19,
+        "image": "https://picsum.photos/seed/gloves-fs1794/600/450",
+        "tags": [
+            "workshop",
+            "tools"
+        ]
+    },
+    {
+        "id": 18,
+        "sku": "FS-1802",
+        "name": "Oil Lantern, Small",
+        "price": 36,
+        "image": "https://images.unsplash.com/photo-1573221566340-81bdde00e00b?w=600&q=80",
+        "tags": [
+            "lighting",
+            "outdoor"
+        ]
+    },
+    {
+        "id": 19,
+        "sku": "FS-1915",
+        "name": "Wooden Tool Chest",
+        "price": 145,
+        "image": "https://images.unsplash.com/photo-1541123437800-1bb1317badc2?w=600&q=80",
+        "tags": [
+            "workshop",
+            "tools"
+        ]
+    },
+    {
+        "id": 20,
+        "sku": "FS-2028",
+        "name": "Wax Paper Bag, Set of 10",
+        "price": 9,
+        "image": "https://images.unsplash.com/photo-1587049633312-d628ae50a8ae?w=600&q=80",
+        "tags": [
+            "kitchen"
+        ]
+    },
+    {
+        "id": 21,
+        "sku": "FS-2131",
+        "name": "Leather Notebook Cover",
+        "price": 26,
+        "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&q=80",
+        "tags": [
+            "stationery"
+        ]
+    },
+    {
+        "id": 22,
+        "sku": "FS-2247",
+        "name": "Steel Camp Shovel",
+        "price": 40,
+        "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=600&q=80",
+        "tags": [
+            "outdoor",
+            "tools"
+        ]
+    }
+]
